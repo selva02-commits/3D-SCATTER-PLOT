@@ -181,6 +181,8 @@ OUTPUT:
 
 
 Conclusion 
+
+
 This project successfully demonstrates how randomly generated 3D points can be transformed and visualized on a 2D display using rotation matrices and projection techniques. Through the implementation of Yaw, Pitch, Roll, degree-to-radian conversion, orthographic projection, and perspective projection, the project provides a practical introduction to the core concepts used in modern computer graphics systems and 3D visualization applications. 
  
  
